@@ -1,0 +1,7 @@
+product_id,product_name,price,stock_quantity,inventory_value
+1,Laptop,55000.00,20,1100000.00
+2,Smartphone,25000.00,35,875000.00
+6,Monitor,12000.00,18,216000.00
+4,Office Chair,7500.00,15,112500.00
+3,Headphones,2000.00,50,100000.00
+5,Keyboard,1500.00,40,60000.00
